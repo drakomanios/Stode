@@ -1024,6 +1024,7 @@ source = { editable = "." }
 dependencies = [
     { name = "fastapi", extra = ["standard"] },
     { name = "paho-mqtt" },
+    { name = "pandas" },
     { name = "yfinance" },
 ]
 
@@ -1031,6 +1032,7 @@ dependencies = [
 requires-dist = [
     { name = "fastapi", extras = ["standard"], specifier = ">=0.168.0" },
     { name = "paho-mqtt", specifier = ">=2.2.0" },
+    { name = "pandas", specifier = ">=3.1.2" },
     { name = "yfinance", specifier = ">=1.8.0" },
 ]
 

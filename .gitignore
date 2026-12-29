@@ -11,3 +11,6 @@ wheels/
 
 # marked data
 replay_data/
+
+# testing
+tests/

@@ -12,6 +12,7 @@ dependencies = [
     "paho-mqtt>=2.2.0",
     "pandas>=3.1.2",
     "pika>=1.5.1",
+    "pytest>=9.2.0",
     "yfinance>=1.8.0",
 ]
 

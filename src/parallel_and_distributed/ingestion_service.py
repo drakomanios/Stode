@@ -7,8 +7,6 @@ from time import sleep
 def on_publish(client, userdata, mid, reason_code, properties):
     print("Success")
 
-
-
 df = pd.read_csv("./replay_data/btcusdt_spot_1m_2024-12.csv")
 
 client = mqtt.Client(CallbackAPIVersion.VERSION2)
